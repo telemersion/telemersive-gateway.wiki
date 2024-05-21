@@ -14,8 +14,8 @@ You are challenged to share different data streams between these locations with 
 
 The telemersive network tools solve this with two components:
 
-* The [telemersive-router](https://gitlab.zhdk.ch/telemersion/telemersive-router)
-* The [telemersive-gateway](https://gitlab.zhdk.ch/telemersion/telemersive-gateway)
+* The [telemersive-router](https://github.com/telemersion/telemersive-router)
+* The [telemersive-gateway](https://github.com/telemersion/telemersive-gateway)
 
 The **telemersive-router** is running on a server with a public IP address, and the **telemersive-gateway** is running on each peer/machine to help bridging the firewall.
 
@@ -33,11 +33,11 @@ A more detailed view shows that the communication between the components is a bi
 
 ![Diagram](svg/DiagramDetail.svg "Solution")
 
-At the core of the system lies the [telemersive-bus](https://gitlab.zhdk.ch/telemersion/telemersive-bus), a [nodejs](https://nodejs.org/en/) library that helps to connect the individual clients (also called a busClient), coordinated by a manager (also called a busManager). It facilitates the creation of individual rooms into which clients can enter if they know the correct password. 
+At the core of the system lies the [telemersive-bus](https://github.com/telemersion/telemersive-bus), a [nodejs](https://nodejs.org/en/) library that helps to connect the individual clients (also called a busClient), coordinated by a manager (also called a busManager). It facilitates the creation of individual rooms into which clients can enter if they know the correct password. 
 
 Each gateway has a busClient that implements this library and opens a [MQTT](https://en.wikipedia.org/wiki/MQTT) connection to the [mqttBroker](https://mosquitto.org/), that is part of the router. 
 
-Also part of the router is the busManager which organizes the creation and access to rooms. It communicates with the [switchBoard](https://gitlab.zhdk.ch/telemersion/telemersive-switchBoard).
+Also part of the router is the busManager which organizes the creation and access to rooms. It communicates with the [switchBoard](https://github.com/telemersion/telemersive-switchBoard).
 
 On the server the router is running each room gets a port-range allocated. For example: If the room number is 11, the port range allocated starts with 11'000 and ends with 11'999. The switchBoard is responsible for starting a set of proxyScripts inside that range. Currently only the first 200 ports in the allocated range are used:
 
@@ -55,7 +55,7 @@ The holepuncher is used for a special ultragrid connection: While it is possible
 
 ## telemersive-gateway
 
-Currently the telemersive-gateway is implemented as a MaxMSP patch, which internally starts a nodejs-object running the client side of the [telemersive-bus](https://gitlab.zhdk.ch/telemersion/telemersive-bus) at the peer's location (also called busClient).
+Currently the telemersive-gateway is implemented as a MaxMSP patch, which internally starts a nodejs-object running the client side of the [telemersive-bus](https://github.com/telemersion/telemersive-bus) at the peer's location (also called busClient).
 
 ![Diagram](media/TG_device_ultragrid_2peers.png "matrix")
 

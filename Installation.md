@@ -1,5 +1,5 @@
 # Download
-To install the telemersive-gateway: download the [latest release](https://gitlab.zhdk.ch/telemersion/telemersive-gateway/-/releases) and drop the unpacked folder inside the [MaxMSP package folder](https://docs.cycling74.com/max8/vignettes/packages) and rename it to 'telemersive-gateway'. If the directory is called differently, the MaxProject will not work.
+To install the telemersive-gateway: download the [latest release](https://github.com/telemersion/telemersive-gateway/-/releases) and drop the unpacked folder inside the [MaxMSP package folder](https://docs.cycling74.com/max8/vignettes/packages) and rename it to 'telemersive-gateway'. If the directory is called differently, the MaxProject will not work.
 
 Restart Max. Now you should be able to find the telemersive-gateway package inside the package manager.
 
