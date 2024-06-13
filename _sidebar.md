@@ -15,7 +15,7 @@
 * [StageControl](StageControl_GUI)
 
 [Tutorials](/Tutorials)
-* [HowTo_ConnectAudioDevicesOnOSX](How to connect audio devices on OSX)
+* [How-to-connect-audio-devices-on-OSX](How to connect audio devices on OSX)
 
 
 [FAQ](/FAQ)
