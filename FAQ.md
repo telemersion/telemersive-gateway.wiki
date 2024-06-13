@@ -6,3 +6,5 @@
       * look for 'NatNetThree2OSC' and 'uv_tb0' .. 'uv_tb9'
     * OSX: System preferences > Security & Privacy > Firewall > Firewall Options
       * look for 'uv-qt'
+* Sending also audio from an NDI stream via Ultragrid degrades the video quality
+    * Route the audio via [Blackhole](https://existential.audio/blackhole/)
