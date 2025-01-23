@@ -3,9 +3,9 @@
 [Installation](Installation)
  * [Configure](Configure)
 
-[Login](/Login)
+[Login](Login)
 
-[Quit](/Quit)
+[Quit](Quit)
 
 [MainGui](MainGui)
 * [Add-and-Remove-a-device](Add-and-Remove-a-device)
@@ -14,7 +14,7 @@
 * [MoCap](MoCap_GUI)
 * [StageControl](StageControl_GUI)
 
-[Tutorials](/Tutorials)
+[Tutorials](Tutorials)
 * [How to connect audio devices on OSX](How-to-connect-audio-devices-on-OSX)
 
 
