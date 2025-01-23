@@ -12,7 +12,7 @@ If you click on the CLI-button, this will write the CLI-command, that started th
 
 This is how the device looks when you just created it:
 
-![](/media/TG_device_ultragrid_overview.png)
+![](./media/TG_device_ultragrid_overview.png)
 
 The first choice to make, is what kind of network architecture you want to use:
 
@@ -25,7 +25,7 @@ The first choice to make, is what kind of network architecture you want to use:
 * Or you want to capture a video on your local machine and transform it into a different format.
   * capture to local
 
-![](/media/TG_device_ultragrid_network_selection.png)
+![](./media/TG_device_ultragrid_network_selection.png)
 
 Once you made your network decision, you need to decide what kind of connection you want to make:
 
@@ -35,7 +35,7 @@ You either want to
 * receive or 
 * do both.
 
-![](/media/TG_device_ultragrid_connection_selection.png)
+![](./media/TG_device_ultragrid_connection_selection.png)
 
 And then you choose what transmission mode you want to use:
 
@@ -43,7 +43,7 @@ And then you choose what transmission mode you want to use:
 * audio
 * both
 
-![](/media/TG_device_ultragrid_transmission.png)
+![](./media/TG_device_ultragrid_transmission.png)
 
 Be aware: Depending on you network selection, some choices are not available and are grayed out.
 
@@ -55,7 +55,7 @@ Be aware: Depending on you network selection, some choices are not available and
 
 Makes this stream available for receivers on this channel.
 
-![](/media/TG_device_ultragrid_send2router.png)
+![](./media/TG_device_ultragrid_send2router.png)
 </details>
 
 <details><summary>receive ultragrid from router</summary>
@@ -64,7 +64,7 @@ Makes this stream available for receivers on this channel.
 
 Receives the provided stream from a sender on this channel.
 
-![](/media/TG_device_ultragrid_receiveFromRouter.png)
+![](./media/TG_device_ultragrid_receiveFromRouter.png)
 
 With the gateway in general, it is only possible to receive the data from the channel the device is attached to. When receiving there is an exception to this rule: it is possible to get the stream from another channel, too. This way you can send a stream to the router (lets say on channel #1) and receive it again from the router for your local use on channel #2.
 
@@ -76,7 +76,7 @@ With the gateway in general, it is only possible to receive the data from the ch
 
 If you want to connect two remote machines with each other for a true peer to peer connection this network type promises the lowest possible latencies. If you want to share the stream with multiple machines, or you have problems connecting, use the network topology that goes via the router.
 
-![](/media/TG_device_ultragrid_peer2peerAutomatic.png)
+![](./media/TG_device_ultragrid_peer2peerAutomatic.png)
 
 </details>
 
@@ -86,7 +86,7 @@ If you want to connect two remote machines with each other for a true peer to pe
 
 If you want to send the stream directly to a local machine you need to enter the machines LAN IP. This setup allows only to connect one machine with another.
 
-![](/media/TG_device_ultragrid_overview.png)
+![](./media/TG_device_ultragrid_overview.png)
 
 </details>
 
@@ -96,7 +96,7 @@ If you want to send the stream directly to a local machine you need to enter the
 
 you can also capture local sources (textures, NDI, attached cameras) and send them to spout/syphon.
 
-![](/media/TG_device_capture2local.png)
+![](./media/TG_device_capture2local.png)
 
 </details>
 
@@ -106,7 +106,7 @@ you can also capture local sources (textures, NDI, attached cameras) and send th
 
 press the little refresh button next to the menu to refresh the content of the menu. select an available texture to send.
 
-![](/media/TG_device_ultragrid_send_syphon.png)
+![](./media/TG_device_ultragrid_send_syphon.png)
 
 </details>
 
@@ -114,7 +114,7 @@ press the little refresh button next to the menu to refresh the content of the m
 
 press the little refresh button next to thh menu to refresh the content of the menu. select an available ndi stream to send.
 
-![](/media/TG_device_ultragrid_send_ndi.png)
+![](./media/TG_device_ultragrid_send_ndi.png)
 
 </details>
 
@@ -122,11 +122,11 @@ press the little refresh button next to thh menu to refresh the content of the m
 
 You can also enter some custom settings.
 
-![](/media/TG_device_ultragrid_customFlags.png)
+![](./media/TG_device_ultragrid_customFlags.png)
 
 Press the 'help:'-button to see a series of options.
 
-![](/media/TG_device_ultragrid_custom_help.png)
+![](./media/TG_device_ultragrid_custom_help.png)
 
 By clicking one, the text is automatically entered into the custom text field.
 
@@ -138,7 +138,7 @@ By clicking one, the text is automatically entered into the custom text field.
 
 If you want to make the received stream available as spout or syphon. Use the default name or enter your own.
 
-![](/media/TG_device_ultragrid_receive_syphon.png)
+![](./media/TG_device_ultragrid_receive_syphon.png)
 
 </details>
 
@@ -146,7 +146,7 @@ If you want to make the received stream available as spout or syphon. Use the de
 
 If you want to make the received stream available as MDI. Use the default name or enter your own.
 
-![](/media/TG_device_ultragrid_receive_ndi.png)
+![](./media/TG_device_ultragrid_receive_ndi.png)
 
 </details>
 
@@ -154,6 +154,6 @@ If you want to make the received stream available as MDI. Use the default name o
 
 If you want to do something custom with the received stream.
 
-![](/media/TG_device_ultragrid_customFlags.png)
+![](./media/TG_device_ultragrid_customFlags.png)
 
 </details>
