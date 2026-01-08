@@ -2,7 +2,7 @@
 
 This is only available for windows machines.
 
-The Gui is a wrapper for the NatNetThree2OSC script that is beeing started in the background. You can find more information on the settings [here](https://github.com/tecartlab/app_NatNetThree2OSC).
+The Gui is a wrapper for the NatNetThree2OSC script that is beeing started in the background. You can find more information on the settings [here](https://github.com/immersive-arts/NatNetFour2OSC).
 
 ![](./media/TG_device_mocap_send2server.png)
 
